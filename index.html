@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>LawLens — Make Your Voice Heard</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
   :root {
     --gold:#E8B84B; --gold-light:#F5D485;
@@ -70,13 +70,13 @@
   .screen.active{display:flex;flex-direction:column;}
 
   /* ── ABOUT TAB ── */
-  .about-hero { background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:18px; padding:2rem 1.5rem; margin-bottom:1.4rem; text-align:center; position:relative; overflow:hidden; }
-  .about-hero::before { content:'⚖️'; position:absolute; font-size:8rem; opacity:.06; top:-10px; right:-10px; transform:rotate(15deg); }
-  .about-hero h2 { font-family:'Playfair Display',serif; color:#fff; font-size:1.6rem; margin-bottom:.5rem; }
+  .about-hero { background:var(--navy); border-radius:8px; padding:2rem 1.5rem; margin-bottom:1.4rem; text-align:center; position:relative; overflow:hidden; }
+  .about-hero::before { display:none; }
+  .about-hero h2 { font-family:'Inter',sans-serif; color:#fff; font-size:1.6rem; margin-bottom:.5rem; font-weight:700; }
   .about-hero p { color:rgba(255,255,255,.6); font-size:.86rem; line-height:1.7; max-width:400px; margin:0 auto; }
   .about-hero .creator { display:inline-flex; align-items:center; gap:8px; background:rgba(232,184,75,.15); border:1px solid rgba(232,184,75,.3); border-radius:100px; padding:6px 14px; font-size:.78rem; color:var(--gold); font-weight:600; margin-top:1rem; }
-  .about-section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:1.4rem; margin-bottom:1.1rem; }
-  .about-section h3 { font-family:'Playfair Display',serif; font-size:1.05rem; color:var(--navy); margin-bottom:.9rem; display:flex; align-items:center; gap:8px; }
+  .about-section { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:1.4rem; margin-bottom:1.1rem; }
+  .about-section h3 { font-family:'Inter',sans-serif; font-size:1.05rem; color:var(--navy); margin-bottom:.9rem; display:flex; align-items:center; gap:8px; }
   body.dark .about-section { background:var(--card); border-color:var(--border); }
   body.dark .about-section h3 { color:#F0F0FF; }
   .about-section p { font-size:.83rem; color:var(--muted); line-height:1.75; margin-bottom:.7rem; }
@@ -90,9 +90,9 @@
   body.dark .pipeline-body strong { color:#F0F0FF; }
   .pipeline-body span { font-size:.77rem; color:var(--muted); line-height:1.6; }
   .about-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; margin-bottom:1.1rem; }
-  .about-stat { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1rem; text-align:center; }
+  .about-stat { background:var(--card); border:1px solid var(--border); border-radius:6px; padding:1rem; text-align:center; }
   body.dark .about-stat { background:var(--card); border-color:var(--border); }
-  .about-stat .snum { font-family:'Playfair Display',serif; font-size:1.5rem; font-weight:700; color:var(--navy); display:block; }
+  .about-stat .snum { font-family:'Inter',sans-serif; font-size:1.5rem; font-weight:700; color:var(--navy); display:block; }
   body.dark .about-stat .snum { color:#F0F0FF; }
   .about-stat .slbl { font-size:.67rem; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
   .privacy-section { margin-bottom:1rem; }
@@ -124,17 +124,17 @@
   .signin-inner .tagline { font-size:.9rem; margin-bottom:2rem; }
   .signin-card {
     background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1);
-    border-radius:20px; padding:2rem; text-align:left;
+    border-radius:8px; padding:2rem; text-align:left;
   }
   .signin-card h2 {
-    font-family:'Playfair Display',serif; font-size:1.4rem;
+    font-family:'Inter',sans-serif; font-size:1.4rem;
     color:#fff; margin-bottom:.3rem;
   }
   .signin-card p { font-size:.82rem; color:rgba(255,255,255,.45); margin-bottom:1.5rem; }
 
   .auth-input {
     width:100%; background:rgba(255,255,255,.07);
-    border:1px solid rgba(255,255,255,.14); border-radius:11px;
+    border:1px solid rgba(255,255,255,.14); border-radius:6px;
     padding:.82rem 1rem; font-family:'DM Sans',sans-serif;
     font-size:.9rem; color:#fff; outline:none;
     transition:border-color .2s; margin-bottom:.75rem;
@@ -143,7 +143,7 @@
   .auth-input:focus { border-color:rgba(232,184,75,.5); }
 
   .auth-btn {
-    width:100%; background:var(--gold); border:none; border-radius:11px;
+    width:100%; background:var(--gold); border:none; border-radius:6px;
     padding:.88rem; font-family:'DM Sans',sans-serif; font-size:.9rem;
     font-weight:700; color:var(--navy); cursor:pointer;
     transition:opacity .2s; margin-bottom:.75rem;
@@ -156,7 +156,7 @@
   .auth-btn.secondary:hover { background:rgba(255,255,255,.15); }
 
   .google-btn {
-    width:100%; background:#fff; border:none; border-radius:11px;
+    width:100%; background:#fff; border:none; border-radius:6px;
     padding:.85rem; font-family:'DM Sans',sans-serif; font-size:.88rem;
     font-weight:600; color:#1A1A2E; cursor:pointer;
     display:flex; align-items:center; justify-content:center; gap:10px;
@@ -250,7 +250,7 @@
   .toast {
     position:fixed; bottom:2rem; left:50%; transform:translateX(-50%) translateY(100px);
     background:var(--navy); border:1px solid rgba(232,184,75,.3);
-    border-radius:12px; padding:.8rem 1.3rem;
+    border-radius:6px; padding:.8rem 1.3rem;
     font-size:.82rem; color:#fff; z-index:500;
     transition:transform .3s ease; white-space:nowrap;
     box-shadow:0 8px 30px rgba(0,0,0,.4);
@@ -258,22 +258,17 @@
   }
   .toast.show { transform:translateX(-50%) translateY(0); }
   #welcome{background:var(--navy);position:relative;overflow:hidden;align-items:center;justify-content:center;text-align:center;padding:2rem;}
-  .bg-grid{position:absolute;inset:0;pointer-events:none;
-    background-image:radial-gradient(circle at 18% 18%,rgba(232,184,75,.13) 0%,transparent 50%),
-    radial-gradient(circle at 82% 82%,rgba(192,57,43,.10) 0%,transparent 50%),
-    linear-gradient(rgba(232,184,75,.03) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(232,184,75,.03) 1px,transparent 1px);
-    background-size:100% 100%,100% 100%,55px 55px,55px 55px;}
+  .bg-grid{display:none;}
   .w-inner{position:relative;z-index:1;max-width:540px;animation:fadeUp .9s ease both;}
-  .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(232,184,75,.12);border:1px solid rgba(232,184,75,.3);border-radius:100px;padding:5px 18px;font-size:.71rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:1.8rem;}
-  .badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
-  h1.brand{font-family:'Playfair Display',serif;font-size:clamp(3.5rem,10vw,6rem);font-weight:900;color:#fff;line-height:1;letter-spacing:-.02em;margin-bottom:.4rem;}
+  .badge{display:inline-block;font-size:.74rem;font-weight:500;letter-spacing:.04em;color:rgba(255,255,255,.45);margin-bottom:1.8rem;}
+  .badge-dot{display:none;}
+  h1.brand{font-family:'Inter',sans-serif;font-size:clamp(3.5rem,10vw,6rem);font-weight:900;color:#fff;line-height:1;letter-spacing:-.02em;margin-bottom:.4rem;}
   h1.brand span{color:var(--gold);}
   .tagline{font-size:clamp(.92rem,2.5vw,1.12rem);color:rgba(255,255,255,.52);font-weight:300;margin-bottom:2.5rem;line-height:1.6;}
 
   .w-options{display:flex;flex-direction:column;gap:.9rem;width:100%;}
-  .w-btn{display:flex;align-items:center;gap:1rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:1.15rem 1.4rem;color:#fff;cursor:pointer;transition:all .25s;text-align:left;width:100%;font-family:'DM Sans',sans-serif;}
-  .w-btn:hover{background:rgba(232,184,75,.12);border-color:rgba(232,184,75,.38);transform:translateY(-2px);}
+  .w-btn{display:flex;align-items:center;gap:1rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:1.15rem 1.4rem;color:#fff;cursor:pointer;transition:all .25s;text-align:left;width:100%;font-family:'DM Sans',sans-serif;}
+  .w-btn:hover{background:rgba(232,184,75,.12);border-color:rgba(232,184,75,.38);}
   .w-btn:disabled{opacity:.5;cursor:not-allowed;transform:none;}
   .w-icon{width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;flex-shrink:0;}
   .gps-icon{background:rgba(232,184,75,.2);}
@@ -284,10 +279,10 @@
   .w-divider::before,.w-divider::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.1);}
 
   .zip-row{display:flex;gap:8px;width:100%;}
-  .zip-input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.88rem 1rem;font-family:'DM Sans',sans-serif;font-size:.95rem;color:#fff;outline:none;transition:border-color .2s;}
+  .zip-input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:.88rem 1rem;font-family:'DM Sans',sans-serif;font-size:.95rem;color:#fff;outline:none;transition:border-color .2s;}
   .zip-input::placeholder{color:rgba(255,255,255,.3);}
   .zip-input:focus{border-color:rgba(232,184,75,.48);}
-  .zip-go{background:var(--gold);border:none;border-radius:12px;padding:.88rem 1.1rem;font-family:'DM Sans',sans-serif;font-size:.83rem;font-weight:700;color:var(--navy);cursor:pointer;white-space:nowrap;transition:opacity .2s;}
+  .zip-go{background:var(--gold);border:none;border-radius:6px;padding:.88rem 1.1rem;font-family:'DM Sans',sans-serif;font-size:.83rem;font-weight:700;color:var(--navy);cursor:pointer;white-space:nowrap;transition:opacity .2s;}
   .zip-go:hover{opacity:.88;}
 
   .w-note{margin-top:1.4rem;font-size:.7rem;color:rgba(255,255,255,.22);}
@@ -300,9 +295,9 @@
   /* ── APP ── */
   #app{background:var(--cream);}
   .nav{background:var(--navy);padding:0 1.4rem;height:58px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(15,30,61,.3);}
-  .nav-brand{font-family:'Playfair Display',serif;font-weight:700;font-size:1.3rem;color:#fff;}
+  .nav-brand{font-family:'Inter',sans-serif;font-weight:700;font-size:1.3rem;color:#fff;}
   .nav-brand span{color:var(--gold);}
-  .nav-loc{display:flex;align-items:center;gap:5px;background:rgba(232,184,75,.14);border:1px solid rgba(232,184,75,.24);border-radius:100px;padding:5px 12px;font-size:.73rem;color:var(--gold);cursor:pointer;transition:background .2s;max-width:200px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+  .nav-loc{display:flex;align-items:center;gap:5px;background:rgba(232,184,75,.14);border:1px solid rgba(232,184,75,.24);border-radius:6px;padding:5px 12px;font-size:.73rem;color:var(--gold);cursor:pointer;transition:background .2s;max-width:200px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
   .nav-loc:hover{background:rgba(232,184,75,.24);}
 
   .tabs{display:flex;background:var(--navy-mid);overflow-x:auto;border-bottom:2px solid rgba(232,184,75,.14);}
@@ -318,11 +313,11 @@
   .tab-panel.active{display:block;animation:fadeUp .38s ease both;}
 
   .sec-hdr{margin-bottom:1.3rem;}
-  .sec-title{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--navy);}
+  .sec-title{font-family:'Inter',sans-serif;font-size:1.5rem;font-weight:700;color:var(--navy);}
   .sec-sub{font-size:.8rem;color:var(--muted);margin-top:3px;}
 
   /* loc bar */
-  .loc-bar{background:var(--navy);border-radius:13px;padding:.95rem 1.15rem;margin-bottom:1.3rem;display:flex;align-items:center;gap:11px;}
+  .loc-bar{background:var(--navy);border-radius:6px;padding:.95rem 1.15rem;margin-bottom:1.3rem;display:flex;align-items:center;gap:11px;}
   .loc-bar .li{font-size:1.1rem;}
   .loc-bar .lt strong{display:block;color:#fff;font-size:.86rem;}
   .loc-bar .lt span{font-size:.74rem;color:rgba(255,255,255,.42);}
@@ -331,20 +326,20 @@
 
   /* source tabs (state/federal) */
   .source-tabs{display:flex;gap:8px;margin-bottom:1.2rem;}
-  .stab{background:var(--card);border:1px solid var(--border);border-radius:100px;padding:5px 14px;font-size:.74rem;font-weight:500;color:var(--muted);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;}
+  .stab{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:5px 14px;font-size:.74rem;font-weight:500;color:var(--muted);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;}
   .stab.active,.stab:hover{background:var(--navy);color:var(--gold);border-color:var(--navy);}
 
   /* filter pills */
   .filter-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:1.1rem;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;}
   .filter-row::-webkit-scrollbar{display:none;}
   .filter-row::after{content:'';flex-shrink:0;width:1px;}
-  .fpill{white-space:nowrap;background:var(--card);border:1px solid var(--border);border-radius:100px;padding:4px 12px;font-size:.73rem;font-weight:500;color:var(--muted);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;flex-shrink:0;scroll-snap-align:start;}
+  .fpill{white-space:nowrap;background:var(--card);border:1px solid var(--border);border-radius:6px;padding:4px 12px;font-size:.73rem;font-weight:500;color:var(--muted);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;flex-shrink:0;scroll-snap-align:start;}
   .fpill.active,.fpill:hover{background:var(--navy);color:var(--gold);border-color:var(--navy);}
 
   /* bill cards */
   .bill-list{display:flex;flex-direction:column;gap:.85rem;}
-  .bill-card{background:var(--card);border:1px solid var(--border);border-radius:15px;overflow:hidden;transition:box-shadow .2s,transform .2s;}
-  .bill-card:hover{box-shadow:0 7px 28px rgba(15,30,61,.1);transform:translateY(-2px);}
+  .bill-card{background:var(--card);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:box-shadow .2s;}
+  .bill-card:hover{box-shadow:0 4px 16px rgba(15,30,61,.08);}
   .bill-top{display:flex;align-items:flex-start;gap:.85rem;padding:1.05rem 1.05rem .8rem;}
   .bbadge{display:inline-block;padding:3px 9px;border-radius:100px;font-size:.65rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;flex-shrink:0;margin-top:2px;}
   .be{background:#EEF2FF;color:#4338CA;} .bh{background:#ECFDF5;color:#059669;}
@@ -364,7 +359,7 @@
   .spill{display:flex;align-items:center;gap:4px;font-size:.68rem;font-weight:500;}
   .sdot{width:5px;height:5px;border-radius:50%;}
   .sa .sdot{background:#16A34A;} .sc .sdot{background:#D97706;} .sp .sdot{background:#2563EB;}
-  .ai-btn{display:flex;align-items:center;gap:4px;background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:var(--gold);border:none;border-radius:8px;padding:4px 10px;font-size:.68rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;transition:opacity .2s;}
+  .ai-btn{display:flex;align-items:center;gap:4px;background:var(--navy);color:var(--gold);border:none;border-radius:6px;padding:4px 10px;font-size:.68rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;transition:opacity .2s;}
   .ai-btn:hover{opacity:.84;}
 
   /* loading skeleton */
@@ -377,15 +372,15 @@
   .skel-full{width:100%;}
 
   /* empty / error */
-  .empty{text-align:center;padding:2.5rem 1rem;background:var(--card);border:1px solid var(--border);border-radius:15px;}
+  .empty{text-align:center;padding:2.5rem 1rem;background:var(--card);border:1px solid var(--border);border-radius:8px;}
   .empty .ei{font-size:2.2rem;margin-bottom:.7rem;}
   .empty p{color:var(--muted);font-size:.85rem;line-height:1.6;}
   .empty a{color:var(--navy);font-weight:600;}
 
   /* rep / cand cards */
   .cand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.9rem;}
-  .cand-card{background:var(--card);border:1px solid var(--border);border-radius:15px;padding:1.15rem;transition:box-shadow .2s,transform .2s;}
-  .cand-card:hover{box-shadow:0 7px 28px rgba(15,30,61,.1);transform:translateY(-2px);}
+  .cand-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.15rem;transition:box-shadow .2s;}
+  .cand-card:hover{box-shadow:0 4px 16px rgba(15,30,61,.08);}
   .ch{display:flex;align-items:center;gap:.85rem;margin-bottom:.85rem;}
   .cav{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:700;color:#fff;flex-shrink:0;}
   .d{background:linear-gradient(135deg,#1D4ED8,#3B82F6);}
@@ -402,7 +397,7 @@
   .clink:hover{background:var(--border);}
 
   .rep-list{display:flex;flex-direction:column;gap:.85rem;}
-  .rep-card{background:var(--card);border:1px solid var(--border);border-radius:15px;padding:1.15rem;}
+  .rep-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.15rem;}
   .rh{display:flex;align-items:center;gap:.85rem;margin-bottom:.85rem;}
   .rav{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy-mid));display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;font-size:.95rem;}
   .rname{font-weight:700;color:var(--navy);font-size:.93rem;}
@@ -423,10 +418,10 @@
   /* modal */
   .modal-overlay{display:none;position:fixed;inset:0;background:rgba(15,30,61,.65);z-index:200;align-items:center;justify-content:center;padding:1.4rem;backdrop-filter:blur(4px);}
   .modal-overlay.open{display:flex;animation:fadeIn .2s ease;}
-  .modal{background:#fff;border-radius:20px;padding:1.8rem;max-width:510px;width:100%;position:relative;animation:slideUp .3s ease;max-height:80vh;overflow-y:auto;}
+  .modal{background:#fff;border-radius:8px;padding:1.8rem;max-width:510px;width:100%;position:relative;animation:slideUp .3s ease;max-height:80vh;overflow-y:auto;}
   .mcl{position:absolute;top:.9rem;right:.9rem;background:var(--border);border:none;border-radius:50%;width:28px;height:28px;cursor:pointer;font-size:.85rem;display:flex;align-items:center;justify-content:center;color:var(--muted);}
   .mtag{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:var(--gold);border-radius:100px;padding:3px 12px;font-size:.68rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-bottom:.85rem;}
-  .modal h3{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--navy);margin-bottom:.85rem;line-height:1.3;}
+  .modal h3{font-family:'Inter',sans-serif;font-size:1.2rem;color:var(--navy);margin-bottom:.85rem;line-height:1.3;}
   .ai-think{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:.81rem;padding:.85rem;background:#F9F9F9;border-radius:10px;margin-bottom:.85rem;}
   .spinner{width:16px;height:16px;border:2px solid var(--border);border-top-color:var(--navy);border-radius:50%;animation:spin .7s linear infinite;flex-shrink:0;}
   .ai-res{font-size:.84rem;line-height:1.68;color:var(--text);}
@@ -449,7 +444,7 @@
   .live-pulse-row{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:.3rem;}
   .live-dot{width:10px;height:10px;background:#E53E3E;border-radius:50%;animation:livePulse 1.5s ease-in-out infinite;}
   @keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(229,62,62,.5)}50%{box-shadow:0 0 0 8px rgba(229,62,62,0)}}
-  .live-label{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:900;letter-spacing:2px;color:var(--navy);}
+  .live-label{font-family:'Inter',sans-serif;font-size:1.1rem;font-weight:900;letter-spacing:2px;color:var(--navy);}
   body.dark .live-label{color:var(--gold);}
   .live-sub{font-size:.76rem;color:var(--muted);margin-bottom:.8rem;}
   .live-chamber-toggle{display:flex;gap:6px;justify-content:center;}
@@ -504,7 +499,7 @@
   /* Community */
   .comm-new-btn{background:var(--gold);color:#1A1D2E;border:none;border-radius:10px;padding:.6rem 1.2rem;font-weight:600;font-size:.82rem;cursor:pointer;width:100%;}
   .comm-new-btn:hover{opacity:.88;}
-  .comm-topic{background:var(--card);border:1px solid var(--border);border-radius:13px;padding:1rem;margin-bottom:.7rem;cursor:pointer;transition:border-color .2s;}
+  .comm-topic{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:1rem;margin-bottom:.7rem;cursor:pointer;transition:border-color .2s;}
   .comm-topic:hover{border-color:var(--gold);}
   .comm-topic-title{font-weight:600;font-size:.92rem;margin-bottom:.3rem;}
   .comm-topic-meta{font-size:.7rem;color:var(--muted);display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;}
@@ -530,7 +525,7 @@
   .comm-compose button:hover{opacity:.88;}
 
   .comm-modal-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.6);z-index:1000;display:flex;align-items:center;justify-content:center;padding:1rem;}
-  .comm-modal{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.5rem;max-width:440px;width:100%;max-height:80vh;overflow-y:auto;}
+  .comm-modal{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;max-width:440px;width:100%;max-height:80vh;overflow-y:auto;}
   .comm-modal h3{margin:0 0 1rem;font-size:1rem;}
   .comm-modal input,.comm-modal textarea,.comm-modal select{width:100%;border:1px solid var(--border);border-radius:8px;padding:.6rem;font-size:.82rem;font-family:inherit;background:var(--card);color:var(--text);margin-bottom:.7rem;box-sizing:border-box;}
   .comm-modal textarea{min-height:80px;resize:vertical;}
@@ -561,14 +556,14 @@
   body.dark .bact-btn:hover { background:var(--navy-mid); }
   .trending-section { margin-bottom:1.4rem; }
   .trending-hdr { display:flex; align-items:center; justify-content:space-between; margin-bottom:.75rem; }
-  .trending-hdr h3 { font-family:'Playfair Display',serif; font-size:1.05rem; font-weight:700; color:var(--navy); display:flex; align-items:center; gap:7px; }
+  .trending-hdr h3 { font-family:'Inter',sans-serif; font-size:1.05rem; font-weight:700; color:var(--navy); display:flex; align-items:center; gap:7px; }
   body.dark .trending-hdr h3 { color:#F0F0FF; }
   .trending-hdr span { font-size:.73rem; color:var(--muted); }
   .trending-cards { display:flex; gap:.75rem; overflow-x:auto; padding-bottom:6px; }
   .trending-cards::-webkit-scrollbar { display:none; }
-  .trending-card { flex-shrink:0; width:210px; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:14px; padding:1rem; cursor:pointer; transition:transform .2s; position:relative; overflow:hidden; }
-  .trending-card::before { content:''; position:absolute; top:-20px; right:-20px; width:70px; height:70px; border-radius:50%; background:rgba(232,184,75,.08); }
-  .trending-card:hover { transform:translateY(-3px); }
+  .trending-card { flex-shrink:0; width:210px; background:var(--navy); border-radius:8px; padding:1rem; cursor:pointer; transition:box-shadow .2s; position:relative; overflow:hidden; border:1px solid rgba(255,255,255,.08); }
+  .trending-card::before { display:none; }
+  .trending-card:hover { box-shadow:0 4px 16px rgba(15,30,61,.2); }
   .trending-rank { font-size:.62rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:.35rem; }
   .trending-title { font-size:.8rem; font-weight:700; color:#fff; line-height:1.35; margin-bottom:.5rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .trending-meta { display:flex; align-items:center; justify-content:space-between; }
@@ -576,9 +571,9 @@
   .trending-hot { font-size:.67rem; background:rgba(232,184,75,.18); border:1px solid rgba(232,184,75,.32); border-radius:100px; padding:2px 8px; color:var(--gold); font-weight:600; }
 
   /* IMPACT SCORE MODAL */
-  .impact-modal { background:#fff; border-radius:20px; padding:1.8rem; max-width:500px; width:100%; position:relative; animation:slideUp .3s ease; max-height:88vh; overflow-y:auto; }
+  .impact-modal { background:#fff; border-radius:8px; padding:1.8rem; max-width:500px; width:100%; position:relative; animation:slideUp .3s ease; max-height:88vh; overflow-y:auto; }
   body.dark .impact-modal { background:#1A1D2E; }
-  .impact-modal h3 { font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--navy); margin-bottom:.4rem; }
+  .impact-modal h3 { font-family:'Inter',sans-serif; font-size:1.2rem; color:var(--navy); margin-bottom:.4rem; }
   body.dark .impact-modal h3 { color:#F0F0FF; }
   .impact-modal .isub { font-size:.78rem; color:var(--muted); margin-bottom:1.1rem; }
   body.dark .impact-modal .isub { color:#9090B0; }
@@ -625,7 +620,7 @@
   .search-bar { position:relative; margin-bottom:1rem; }
   .search-bar input {
     width:100%; background:var(--card); border:1px solid var(--border);
-    border-radius:12px; padding:.75rem 1rem .75rem 2.6rem;
+    border-radius:6px; padding:.75rem 1rem .75rem 2.6rem;
     font-family:'DM Sans',sans-serif; font-size:.88rem; color:var(--text);
     outline:none; transition:border-color .2s;
   }
@@ -641,7 +636,7 @@
   .status-filter::after { content:''; flex-shrink:0; width:1px; }
   .sfpill {
     white-space:nowrap; background:var(--card); border:1px solid var(--border);
-    border-radius:100px; padding:3px 11px; font-size:.7rem; font-weight:600;
+    border-radius:6px; padding:3px 11px; font-size:.7rem; font-weight:600;
     color:var(--muted); cursor:pointer; transition:all .2s; font-family:'DM Sans',sans-serif;
     display:flex; align-items:center; gap:4px;
   }
@@ -680,11 +675,11 @@
 
   /* LETTER MODAL */
   .letter-modal {
-    background:#fff; border-radius:20px; padding:1.8rem;
+    background:#fff; border-radius:8px; padding:1.8rem;
     max-width:540px; width:100%; position:relative;
     animation:slideUp .3s ease; max-height:88vh; overflow-y:auto;
   }
-  .letter-modal h3 { font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--navy); margin-bottom:.5rem; }
+  .letter-modal h3 { font-family:'Inter',sans-serif; font-size:1.2rem; color:var(--navy); margin-bottom:.5rem; }
   .letter-modal .lsub { font-size:.78rem; color:var(--muted); margin-bottom:1rem; }
   .rep-select {
     width:100%; padding:.7rem .9rem; border:1px solid var(--border);
@@ -716,9 +711,9 @@
   .email-btn:hover { background:var(--border); }
 
   /* ── VOTE HISTORY MODAL ── */
-  .vote-modal { background:#fff; border-radius:20px; padding:1.8rem; max-width:520px; width:100%; position:relative; animation:slideUp .3s ease; max-height:88vh; overflow-y:auto; }
+  .vote-modal { background:#fff; border-radius:8px; padding:1.8rem; max-width:520px; width:100%; position:relative; animation:slideUp .3s ease; max-height:88vh; overflow-y:auto; }
   body.dark .vote-modal { background:#1A1D2E; }
-  .vote-modal h3 { font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--navy); margin-bottom:.3rem; }
+  .vote-modal h3 { font-family:'Inter',sans-serif; font-size:1.2rem; color:var(--navy); margin-bottom:.3rem; }
   body.dark .vote-modal h3 { color:#F0F0FF; }
   .vote-modal .vsub { font-size:.78rem; color:var(--muted); margin-bottom:1rem; }
   .vote-item { display:flex; align-items:flex-start; gap:.75rem; padding:.75rem 0; border-bottom:1px solid var(--border); }
@@ -747,7 +742,7 @@
   /* ── FLOOR VOTE CALENDAR ── */
   .vcal-section { margin-bottom:1.3rem; }
   .vcal-hdr { display:flex; align-items:center; justify-content:space-between; margin-bottom:.65rem; cursor:pointer; user-select:none; }
-  .vcal-hdr h3 { font-family:'Playfair Display',serif; font-size:1rem; font-weight:700; color:var(--navy); display:flex; align-items:center; gap:7px; margin:0; }
+  .vcal-hdr h3 { font-family:'Inter',sans-serif; font-size:1rem; font-weight:700; color:var(--navy); display:flex; align-items:center; gap:7px; margin:0; }
   body.dark .vcal-hdr h3 { color:#F0F0FF; }
   .vcal-toggle { font-size:.72rem; color:var(--muted); background:var(--card); border:1px solid var(--border); border-radius:100px; padding:3px 11px; }
   .vcal-body { display:none; }
@@ -775,8 +770,8 @@
 
   /* VOTER REG BANNER */
   .voter-banner {
-    background:linear-gradient(135deg,var(--navy),var(--navy-mid));
-    border-radius:14px; padding:1.1rem 1.2rem;
+    background:var(--navy);
+    border-radius:6px; padding:1.1rem 1.2rem;
     display:flex; align-items:center; gap:1rem;
     margin-bottom:1.2rem; cursor:pointer; text-decoration:none;
     transition:opacity .2s;
@@ -852,12 +847,12 @@
           <div id="profileAvatar" style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#C8900A);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:700;color:var(--navy);overflow:hidden;">
             <span id="profileAvatarLetter">?</span>
           </div>
-          <div style="position:absolute;bottom:0;right:0;background:var(--navy-mid);border:2px solid rgba(232,184,75,.4);border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:.65rem;">✏️</div>
+          <div style="position:absolute;bottom:0;right:0;background:var(--navy-mid);border:2px solid rgba(232,184,75,.4);border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:.65rem;"></div>
         </div>
         <input type="file" id="avatarInput" accept="image/*" style="display:none;" onchange="previewAvatar(this)"/>
       </div>
 
-      <h2 id="profileGreeting" style="font-family:'Playfair Display',serif;color:#fff;font-size:1.5rem;margin-bottom:.3rem;text-align:center;">Hi, there! 👋</h2>
+      <h2 id="profileGreeting" style="font-family:'Inter',sans-serif;color:#fff;font-size:1.5rem;margin-bottom:.3rem;text-align:center;">Hi, there!</h2>
       <p style="color:rgba(255,255,255,.45);font-size:.82rem;margin-bottom:1.6rem;text-align:center;">Let's set up your LawLens profile</p>
 
       <!-- Display Name -->
@@ -891,14 +886,14 @@
       <div style="margin-bottom:1.4rem;">
         <label style="display:block;font-size:.74rem;font-weight:600;color:rgba(255,255,255,.55);margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em;">Topics You Care About</label>
         <div style="display:flex;flex-wrap:wrap;gap:7px;" id="topicPills">
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="education">🏫 Education</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="health">🏥 Health</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="environment">🌿 Environment</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="tax">💰 Tax &amp; Budget</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="housing">🏠 Housing</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="immigration">🌎 Immigration</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="criminal">⚖️ Criminal Justice</button>
-          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="veterans">🎖️ Veterans</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="education">Education</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="health">Health</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="environment">Environment</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="tax">Tax &amp; Budget</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="housing">Housing</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="immigration">Immigration</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="criminal">Criminal Justice</button>
+          <button class="topic-pill" onclick="toggleTopic(this)" data-topic="veterans">Veterans</button>
         </div>
       </div>
 
@@ -919,7 +914,7 @@
     <div class="w-options">
       <!-- GPS -->
       <button class="w-btn" id="gpsBtn" onclick="useGPS()">
-        <div class="w-icon gps-icon">📍</div>
+        <div class="w-icon gps-icon">GPS</div>
         <div class="w-txt"><strong>Use My Location</strong><span>Auto-detect via GPS</span></div>
       </button>
 
@@ -949,9 +944,9 @@
   <nav class="nav">
     <div class="nav-brand">Law<span>Lens</span></div>
     <div style="display:flex;align-items:center;gap:8px;">
-      <button class="dark-toggle" id="darkBtn" onclick="toggleDark()">🌙 Dark</button>
-      <button class="notif-btn" id="notifBell" onclick="showNotifSettings()" title="Bill notifications" style="display:none;">🔔</button>
-      <div class="nav-loc" onclick="goBack()">📍 <span id="navLoc">—</span></div>
+      <button class="dark-toggle" id="darkBtn" onclick="toggleDark()">Dark</button>
+      <button class="notif-btn" id="notifBell" onclick="showNotifSettings()" title="Bill notifications" style="display:none;">Bell</button>
+      <div class="nav-loc" onclick="goBack()"><span id="navLoc">—</span></div>
       <div class="user-avatar" id="userAvatar" onclick="toggleUserMenu()" style="display:none;">
         <span id="userInitial">?</span>
       </div>
@@ -964,26 +959,26 @@
       <div id="menuUserEmail">—</div>
     </div>
     <div class="user-menu-item" onclick="showProfilePage()">
-      👤 Edit Profile
+      Edit Profile
     </div>
     <div class="user-menu-item" onclick="switchTab('bookmarks', document.querySelector('[onclick*=bookmarks]'))">
-      🔖 My Saved Bills
+      My Saved Bills
     </div>
     <div class="user-menu-item" id="menuNotifItem" onclick="showNotifSettings()" style="display:none;">
-      🔔 Notification Settings
+      Notification Settings
     </div>
     <div class="user-menu-item danger" onclick="signOutUser()">
-      ↩ Sign Out
+      Sign Out
     </div>
   </div>
   <div class="tabs">
-    <button class="tab-btn active" onclick="switchTab('bills',this)"><span class="ti">📋</span>Bills</button>
-    <button class="tab-btn" onclick="switchTab('candidates',this)"><span class="ti">🗳️</span>Candidates</button>
-    <button class="tab-btn" onclick="switchTab('contact',this)"><span class="ti">📞</span>Contact</button>
-    <button class="tab-btn" id="tabBookmarks" onclick="switchTab('bookmarks',this)"><span class="ti">🔖</span>Saved</button>
-    <button class="tab-btn" onclick="switchTab('livefeed',this)"><span class="ti">🔴</span>Live</button>
-    <button class="tab-btn" id="tabCommunity" onclick="switchTab('community',this)"><span class="ti">💬</span>Community</button>
-    <button class="tab-btn" onclick="switchTab('about',this)"><span class="ti">ℹ️</span>About</button>
+    <button class="tab-btn active" onclick="switchTab('bills',this)">Bills</button>
+    <button class="tab-btn" onclick="switchTab('candidates',this)">Candidates</button>
+    <button class="tab-btn" onclick="switchTab('contact',this)">Contact</button>
+    <button class="tab-btn" id="tabBookmarks" onclick="switchTab('bookmarks',this)">Saved</button>
+    <button class="tab-btn" onclick="switchTab('livefeed',this)">Live</button>
+    <button class="tab-btn" id="tabCommunity" onclick="switchTab('community',this)">Community</button>
+    <button class="tab-btn" onclick="switchTab('about',this)">About</button>
   </div>
   <div class="content">
 
@@ -995,7 +990,7 @@
           <div class="sec-title">Bills in Your Area</div>
           <div class="sec-sub" id="billsSub">State &amp; federal legislation</div>
           <div style="margin-top:5px;font-size:.75rem;color:var(--muted);display:flex;align-items:center;gap:6px;">
-            <span>📍</span><strong id="locName" style="color:var(--navy);font-weight:600;">—</strong>
+            <strong id="locName" style="color:var(--navy);font-weight:600;">—</strong>
             <span id="locSub" style="color:var(--muted);">—</span>
             <button class="change-btn" style="margin-left:4px;" onclick="goBack()">Change</button>
           </div>
@@ -1004,39 +999,39 @@
 
       <!-- Search bar -->
       <div class="search-bar" style="margin-bottom:.8rem;">
-        <span class="search-icon">🔍</span>
+        <span class="search-icon">Search</span>
         <input type="text" id="billSearch" placeholder="Search bills by keyword…" oninput="renderBills()"/>
       </div>
 
       <!-- State / Federal + filters in one row -->
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:1rem;">
-        <button class="stab active" id="stateTab" onclick="switchSource('state',this)">🏛️ State</button>
-        <button class="stab" id="fedTab" onclick="switchSource('federal',this)">🇺🇸 Federal</button>
+        <button class="stab active" id="stateTab" onclick="switchSource('state',this)">State</button>
+        <button class="stab" id="fedTab" onclick="switchSource('federal',this)">Federal</button>
         <div style="width:1px;height:20px;background:var(--border);flex-shrink:0;"></div>
         <div class="filter-row" id="filterRow" style="margin-bottom:0;flex:1;"></div>
         <button class="sfpill on" id="statusAll"   onclick="filterStatus('all',this)"      style="flex-shrink:0;">All</button>
-        <button class="sfpill"   id="statusActive" onclick="filterStatus('active',this)"   style="flex-shrink:0;">🟢 Active</button>
-        <button class="sfpill"   id="statusCommit" onclick="filterStatus('committee',this)" style="flex-shrink:0;">🟡 In Committee</button>
-        <button class="sfpill"   id="statusPassed" onclick="filterStatus('passed',this)"   style="flex-shrink:0;">🔵 Passed / Signed</button>
+        <button class="sfpill"   id="statusActive" onclick="filterStatus('active',this)"   style="flex-shrink:0;">Active</button>
+        <button class="sfpill"   id="statusCommit" onclick="filterStatus('committee',this)" style="flex-shrink:0;">In Committee</button>
+        <button class="sfpill"   id="statusPassed" onclick="filterStatus('passed',this)"   style="flex-shrink:0;">Passed / Signed</button>
       </div>
 
       <!-- TRENDING — tucked in, not overwhelming -->
       <div class="trending-section" id="trendingSection" style="display:none;">
         <div class="trending-hdr">
-          <h3>🔥 Trending in <span id="trendingState">Your State</span></h3>
+          <h3>Trending in <span id="trendingState">Your State</span></h3>
           <span>Most active this week</span>
         </div>
         <div class="trending-cards" id="trendingCards"></div>
       </div>
 
       <div id="keyBanner" class="key-banner" style="display:none;margin-bottom:.8rem;">
-        <span id="bannerMsg">✅ <strong>Fully Live</strong> — All APIs active!</span>
+        <span id="bannerMsg">Fully Live — All APIs active!</span>
       </div>
 
       <!-- FLOOR VOTE TRACKER -->
       <div class="vcal-section" id="vcalSection">
         <div class="vcal-hdr" onclick="toggleVcal()">
-          <h3>📅 Recent Floor Votes</h3>
+          <h3>Recent Floor Votes</h3>
           <span class="vcal-toggle" id="vcalToggle">Show ▾</span>
         </div>
         <div class="vcal-body" id="vcalBody">
@@ -1065,7 +1060,7 @@
         <div class="sec-sub">Make your voice heard directly</div>
       </div>
       <a class="voter-banner" href="https://vote.gov" target="_blank">
-        <div class="voter-icon">🗳️</div>
+        <div class="voter-icon">VOTE</div>
         <div class="voter-text">
           <strong>Register to Vote</strong>
           <span>Check your registration or register at vote.gov — free &amp; official</span>
@@ -1073,12 +1068,12 @@
         <div class="voter-arrow">→</div>
       </a>
       <div class="source-tabs" style="margin-bottom:1.2rem;">
-        <button class="stab active" id="repStateTab" onclick="switchRepView('state',this)">🏛️ State</button>
-        <button class="stab" id="repFedTab" onclick="switchRepView('federal',this)">🇺🇸 Federal</button>
+        <button class="stab active" id="repStateTab" onclick="switchRepView('state',this)">State</button>
+        <button class="stab" id="repFedTab" onclick="switchRepView('federal',this)">Federal</button>
       </div>
       <div id="repList" class="rep-list"></div>
       <div class="tip-box">
-        <div class="tip-title">✉️ Tips for Effective Contact</div>
+        <div class="tip-title">Tips for Effective Contact</div>
         <div class="tip-text">Mention the bill number. Share how it personally affects you. Ask for a specific action. Keep it under 3 paragraphs. Follow up if you don't hear back within 2 weeks.</div>
       </div>
     </div>
@@ -1103,8 +1098,8 @@
         <p class="live-sub">Real-time floor activity from the U.S. House &amp; Senate</p>
         <div class="live-chamber-toggle">
           <button class="live-ch-btn active" id="liveBtnAll" onclick="filterLiveFeed('all')">All</button>
-          <button class="live-ch-btn" id="liveBtnHouse" onclick="filterLiveFeed('house')">🏛 House</button>
-          <button class="live-ch-btn" id="liveBtnSenate" onclick="filterLiveFeed('senate')">🏛 Senate</button>
+          <button class="live-ch-btn" id="liveBtnHouse" onclick="filterLiveFeed('house')">House</button>
+          <button class="live-ch-btn" id="liveBtnSenate" onclick="filterLiveFeed('senate')">Senate</button>
         </div>
       </div>
       <div class="live-ticker-wrap">
@@ -1127,7 +1122,7 @@
       <div class="sec-sub">Discuss bills, share ideas, and organize with fellow citizens.</div>
 
       <div id="commAuthGate" style="display:none;text-align:center;padding:1.5rem;color:var(--muted);font-size:.85rem;">
-        🔒 Sign in to participate in community discussions.
+        Sign in to participate in community discussions.
       </div>
 
       <div id="commControls">
@@ -1153,8 +1148,8 @@
       <div class="about-hero">
         <h2>About LawLens</h2>
         <p>Real bills. Real reps. No spin. LawLens was built to close the civic engagement gap — making government transparent and accessible for everyone, everywhere.</p>
-        <div class="creator">🎓 Built by Vaishnavi Tummalapalli</div>
-        <div style="margin-top:.6rem;font-size:.72rem;color:rgba(255,255,255,.35);">👁 <span id="stat-visitors">—</span> visits</div>
+        <div class="creator">Built by Vaishnavi Tummalapalli</div>
+        <div style="margin-top:.6rem;font-size:.72rem;color:rgba(255,255,255,.35);">Visits: <span id="stat-visitors">—</span> visits</div>
       </div>
 
       <!-- Stats -->
@@ -1166,7 +1161,7 @@
 
       <!-- Mission -->
       <div class="about-section">
-        <h3>🎯 Our Mission</h3>
+        <h3>Our Mission</h3>
         <p>Only 37% of Americans can name their U.S. representative. Fewer than 1 in 5 young people feel confident contacting an elected official. LawLens exists to change that.</p>
         <p>We believe civic engagement shouldn't require a law degree. By surfacing real legislation, real representatives, and plain-language summaries in one place — LawLens helps every citizen understand what's happening in their government and take action.</p>
         <p>LawLens is 100% nonpartisan. We show all bills and all representatives regardless of party, and our AI summaries are designed to present both supporter and critic perspectives without bias.</p>
@@ -1174,65 +1169,65 @@
 
       <!-- How a Bill Becomes Law -->
       <div class="about-section">
-        <h3>📜 How a Bill Becomes Law</h3>
+        <h3>How a Bill Becomes Law</h3>
         <p style="margin-bottom:1rem;">Every law in the United States starts as an idea. Here's the journey from idea to law:</p>
         <div class="bill-pipeline">
           <div class="pipeline-step">
-            <div class="pipeline-icon">💡</div>
+            <div class="pipeline-icon">1</div>
             <div class="pipeline-body">
               <strong>1. Introduction</strong>
               <span>A senator or representative writes the bill and formally introduces it. The bill gets an ID — like "HR 1" (House Bill) or "S 150" (Senate Bill). At the state level, bills are labeled "HB" or "SB" depending on which chamber introduced it.</span>
             </div>
           </div>
           <div class="pipeline-step">
-            <div class="pipeline-icon">🔬</div>
+            <div class="pipeline-icon">2</div>
             <div class="pipeline-body">
               <strong>2. Committee Review</strong>
               <span>The bill is sent to a relevant committee — for example, a healthcare bill goes to the Health Committee. The committee holds hearings, invites experts, makes changes (called "markups"), and votes on whether to send it forward. Most bills die here.</span>
             </div>
           </div>
           <div class="pipeline-step">
-            <div class="pipeline-icon">🗣️</div>
+            <div class="pipeline-icon">3</div>
             <div class="pipeline-body">
               <strong>3. Floor Debate</strong>
               <span>If the committee approves it, the full House or Senate debates the bill. Members give speeches, propose amendments, and argue for or against it. This is the stage where your rep's vote actually matters most.</span>
             </div>
           </div>
           <div class="pipeline-step">
-            <div class="pipeline-icon">🗳️</div>
+            <div class="pipeline-icon">4</div>
             <div class="pipeline-body">
               <strong>4. Chamber Vote</strong>
               <span>The full chamber votes. In the House, a simple majority (218 of 435) passes the bill. In the Senate, most bills need 60 votes to overcome a filibuster, then a simple majority to pass.</span>
             </div>
           </div>
           <div class="pipeline-step">
-            <div class="pipeline-icon">🔄</div>
+            <div class="pipeline-icon">5</div>
             <div class="pipeline-body">
               <strong>5. The Other Chamber</strong>
               <span>The bill must pass both the House AND the Senate in identical form. If the Senate changes anything, the bill goes to a Conference Committee where both sides negotiate until they agree on the same text.</span>
             </div>
           </div>
           <div class="pipeline-step">
-            <div class="pipeline-icon">✍️</div>
+            <div class="pipeline-icon">6</div>
             <div class="pipeline-body">
               <strong>6. Presidential Action</strong>
               <span>The President has 10 days to sign the bill into law or veto it. If vetoed, Congress can override with a two-thirds majority in both chambers. If the President does nothing and Congress is in session, the bill automatically becomes law after 10 days.</span>
             </div>
           </div>
           <div class="pipeline-step">
-            <div class="pipeline-icon">⚖️</div>
+            <div class="pipeline-icon">7</div>
             <div class="pipeline-body">
               <strong>7. Law — and Beyond</strong>
               <span>Once signed, it becomes part of the U.S. Code. But it can still be challenged in court — the Supreme Court can strike down any law that violates the Constitution. That's the system of checks and balances in action.</span>
             </div>
           </div>
         </div>
-        <p style="background:rgba(232,184,75,.08);border:1px solid rgba(232,184,75,.2);border-radius:10px;padding:.8rem;font-size:.78rem;color:var(--navy);margin-top:.5rem;">💡 <strong>At the state level</strong>, the process is nearly identical — bills go through a state House and Senate, then to the Governor instead of the President. LawLens tracks both.</p>
+        <p style="background:rgba(232,184,75,.08);border:1px solid rgba(232,184,75,.2);border-radius:10px;padding:.8rem;font-size:.78rem;color:var(--navy);margin-top:.5rem;"><strong>At the state level</strong>, the process is nearly identical — bills go through a state House and Senate, then to the Governor instead of the President. LawLens tracks both.</p>
       </div>
 
       <!-- Civic Glossary -->
       <div class="about-section">
-        <h3>📖 Civic Glossary</h3>
+        <h3>Civic Glossary</h3>
         <div class="privacy-section">
           <h4>Filibuster</h4>
           <p>A Senate tactic where a senator speaks indefinitely to delay or block a vote. To stop it, 60 senators must vote for "cloture" (ending debate). This is why many bills need 60 votes to pass the Senate even though a simple majority is technically enough.</p>
@@ -1269,7 +1264,7 @@
 
       <!-- Data Sources -->
       <div class="about-section">
-        <h3>🔌 Data Sources</h3>
+        <h3>Data Sources</h3>
         <p>LawLens pulls from official government APIs to ensure accuracy:</p>
         <div class="privacy-section">
           <h4>Open States API</h4>
@@ -1294,7 +1289,7 @@
 
       <!-- Privacy Policy -->
       <div class="about-section">
-        <h3>🔒 Privacy Policy</h3>
+        <h3>Privacy Policy</h3>
         <p style="font-size:.75rem;color:var(--muted);margin-bottom:1rem;">Last updated: March 2026</p>
 
         <div class="privacy-section">
@@ -1341,7 +1336,7 @@
 
       <!-- Terms -->
       <div class="about-section">
-        <h3>📋 Terms of Service</h3>
+        <h3>Terms of Service</h3>
         <p style="font-size:.75rem;color:var(--muted);margin-bottom:1rem;">Last updated: March 2026</p>
         <div class="privacy-section">
           <h4>Use of Service</h4>
@@ -1365,7 +1360,7 @@
         </div>
       </div>
 
-      <p style="text-align:center;font-size:.73rem;color:var(--muted);margin-top:1rem;margin-bottom:2rem;">© 2026 LawLens · Built with 🏛️ by Vaishnavi Tummalapalli · All rights reserved</p>
+      <p style="text-align:center;font-size:.73rem;color:var(--muted);margin-top:1rem;margin-bottom:2rem;">© 2026 LawLens · Built by Vaishnavi Tummalapalli · All rights reserved</p>
 
     </div>
 
@@ -1376,13 +1371,13 @@
 <div class="modal-overlay" id="letterModal" onclick="closeLetterModal(event)">
   <div class="letter-modal">
     <button class="mcl" onclick="document.getElementById('letterModal').classList.remove('open');return false;">✕</button>
-    <h3>✉️ Write to Your Rep</h3>
+    <h3>Write to Your Rep</h3>
     <p class="lsub" id="letterBillName"></p>
     <select class="rep-select" id="letterRepSelect"></select>
     <textarea id="letterText" spellcheck="true"></textarea>
     <div class="letter-actions">
-      <button class="copy-btn" onclick="copyLetter()">📋 Copy Letter</button>
-      <button class="email-btn" id="emailLetterBtn" onclick="sendEmail()">📧 Open in Email</button>
+      <button class="copy-btn" onclick="copyLetter()">Copy Letter</button>
+      <button class="email-btn" id="emailLetterBtn" onclick="sendEmail()">Open in Email</button>
     </div>
   </div>
 </div>
@@ -1391,7 +1386,7 @@
 <div class="modal-overlay" id="impactModal" onclick="closeImpactModal(event)">
   <div class="impact-modal">
     <button class="mcl" onclick="document.getElementById('impactModal').classList.remove('open')">✕</button>
-    <h3>⚡ Bill Impact Score</h3>
+    <h3>Bill Impact Score</h3>
     <p class="isub" id="impactBillName">How does this bill affect you personally?</p>
     <div class="profile-form">
       <div class="profile-row">
@@ -1440,8 +1435,8 @@
         </select>
       </div>
     </div>
-    <button class="analyze-btn" onclick="runImpactAnalysis()">⚡ Analyze My Impact</button>
-    <p style="font-size:.65rem;color:var(--muted);margin-top:.6rem;line-height:1.5;text-align:center;">🔒 Your demographic info is processed locally in your browser and is <strong>never stored, sent to any server, or shared</strong>. It is only used to estimate bill relevance on this page.</p>
+    <button class="analyze-btn" onclick="runImpactAnalysis()">Analyze My Impact</button>
+    <p style="font-size:.65rem;color:var(--muted);margin-top:.6rem;line-height:1.5;text-align:center;">Your demographic info is processed locally in your browser and is <strong>never stored, sent to any server, or shared</strong>. It is only used to estimate bill relevance on this page.</p>
     <div class="impact-result" id="impactResult" style="display:none;"></div>
   </div>
 </div>
@@ -1450,7 +1445,7 @@
 <div class="modal-overlay" id="aiModal" onclick="closeModal(event)">
   <div class="modal">
     <button class="mcl" onclick="document.getElementById('aiModal').classList.remove('open')">✕</button>
-    <div class="mtag">✦ AI Summary</div>
+    <div class="mtag">AI Summary</div>
     <h3 id="mTitle"></h3>
     <div id="aiThink" class="ai-think"><div class="spinner"></div>Generating plain-language summary…</div>
     <div id="aiRes" class="ai-res" style="display:none;"></div>
@@ -1461,12 +1456,12 @@
 <div class="modal-overlay" id="voteModal" onclick="if(event.target===this)closeVoteModal()">
   <div class="vote-modal">
     <button class="mcl" onclick="closeVoteModal()">✕</button>
-    <div class="mtag">🗳️ Voting Record</div>
+    <div class="mtag">Voting Record</div>
     <h3 id="voteRepName"></h3>
     <p class="vsub" id="voteRepTitle"></p>
     <div id="voteLoading" class="ai-think"><div class="spinner"></div>Fetching recent votes…</div>
     <div id="voteList" style="display:none;"></div>
-    <a id="voteGovTrack" href="#" target="_blank" class="vote-gtlink">🔗 Full Record on GovTrack</a>
+    <a id="voteGovTrack" href="#" target="_blank" class="vote-gtlink">Full Record on GovTrack</a>
   </div>
 </div>
 
@@ -1546,7 +1541,7 @@ function handleAuth() {
   if (!email || !pass) { showAuthError('Please enter your email and password.'); return; }
 
   if (!FIREBASE_READY) {
-    showToast('⚙️ Add Firebase config to enable accounts');
+    showToast('Add Firebase config to enable accounts');
     continueAsGuest();
     return;
   }
@@ -1558,8 +1553,6 @@ function handleAuth() {
         return cred.user.updateProfile({ displayName: name });
       })
       .then(function() {
-        // Send welcome email via Firebase
-        auth.currentUser.sendEmailVerification();
         sendWelcomeEmail(name, email);
         incrementRegistrationCount();
         // Save user profile to Firestore
@@ -1587,7 +1580,7 @@ function handleAuth() {
 
 function signInWithGoogle() {
   if (!FIREBASE_READY) {
-    showToast('⚙️ Add Firebase config to enable Google sign-in');
+    showToast('Add Firebase config to enable Google sign-in');
     continueAsGuest();
     return;
   }
@@ -1649,7 +1642,7 @@ function signOutUser() {
   document.getElementById('app').classList.remove('active');
   document.getElementById('welcome').classList.remove('active');
   document.getElementById('signin').classList.add('active');
-  showToast('👋 Signed out successfully');
+  showToast('Signed out successfully');
 }
 
 function friendlyAuthError(code) {
@@ -1692,16 +1685,16 @@ function loadRegCount() {
   var countEl = document.getElementById('regCount');
   if (!countEl) { return; }
   if (!db) {
-    countEl.textContent = '👥 Signups: (host app to track)';
+    countEl.textContent = 'Signups: (host app to track)';
     return;
   }
   db.collection('stats').doc('registrations').get()
     .then(function(doc) {
       var count = doc.exists ? (doc.data().count || 0) : 0;
-      countEl.textContent = '👥 Total Signups: ' + count;
+      countEl.textContent = 'Total Signups: ' + count;
     })
     .catch(function() {
-      countEl.textContent = '👥 Signups: enable Firestore';
+      countEl.textContent = 'Signups: enable Firestore';
     });
 }
 
@@ -1718,14 +1711,14 @@ document.addEventListener('click', function(e) {
 function showNotifSettings() {
   document.getElementById('userMenu').classList.remove('open');
   if (isGuest || !currentUser || !currentUser.email) {
-    showToast('🔒 Sign in with email to enable bill notifications');
+    showToast('Sign in with email to enable bill notifications');
     return;
   }
-  showToast('🔔 Notifications are on for all your saved bills');
+  showToast('Notifications are on for all your saved bills');
 }
 
 function showProfileSetup(name) {
-  document.getElementById('profileGreeting').textContent = 'Hi, ' + (name || 'there') + '! 👋';
+  document.getElementById('profileGreeting').textContent = 'Hi, ' + (name || 'there') + '!';
   document.getElementById('profileAvatarLetter').textContent = (name || '?')[0].toUpperCase();
   if (currentUser && currentUser.displayName) {
     document.getElementById('profileName').value = currentUser.displayName;
@@ -1937,7 +1930,7 @@ function onBillStatusChanged(savedBill, newStatus, uid) {
   updateNotifBell();
 
   // Show toast
-  showToast('📢 Bill update: <strong>' + savedBill.title.slice(0, 40) + '…</strong> → ' + newStatus);
+  showToast('Bill update: <strong>' + savedBill.title.slice(0, 40) + '…</strong> → ' + newStatus);
 
   // Send email notification
   sendStatusChangeEmail(savedBill.title, savedBill.id, savedBill.status, newStatus);
@@ -1968,10 +1961,10 @@ function updateNotifBell() {
   if (!bell) { return; }
   var count = notifications.length;
   if (count > 0) {
-    bell.innerHTML = '🔔 <span style="background:#C0392B;color:#fff;border-radius:100px;padding:1px 6px;font-size:.65rem;font-weight:700;">' + count + '</span>';
+    bell.innerHTML = '<span style="background:#C0392B;color:#fff;border-radius:100px;padding:1px 6px;font-size:.65rem;font-weight:700;">' + count + '</span>';
     bell.style.color = 'var(--gold)';
   } else {
-    bell.innerHTML = '🔔';
+    bell.innerHTML = 'Bell';
     bell.style.color = 'rgba(255,255,255,.6)';
   }
 }
@@ -1979,17 +1972,17 @@ function updateNotifBell() {
 function showNotifSettings() {
   document.getElementById('userMenu').classList.remove('open');
   if (isGuest || !currentUser || !currentUser.email) {
-    showToast('🔒 Sign in with email to enable bill notifications');
+    showToast('Sign in with email to enable bill notifications');
     return;
   }
   if (notifications.length === 0) {
-    showToast('🔔 No new bill updates. You\'ll be notified when saved bills change status.');
+    showToast('No new bill updates. You\'ll be notified when saved bills change status.');
     return;
   }
   // Show notification list as toast messages
   notifications.slice(0, 3).forEach(function(n, i) {
     setTimeout(function() {
-      showToast('📋 ' + n.title.slice(0, 35) + '… → <strong>' + n.newStatus + '</strong>');
+      showToast(' + n.title.slice(0, 35) + '… → <strong>' + n.newStatus + '</strong>');
     }, i * 1200);
   });
   notifications = []; // clear after viewing
@@ -2731,7 +2724,7 @@ function renderBillsOnly() {
         ? 'No state bills found for your location. State bill data comes from OpenStates — check back later or try a different ZIP code.'
         : 'No federal bills loaded yet. Please wait a moment and try again.')
       : 'No bills match your search or filters. Try adjusting them.';
-    el.innerHTML = '<div class="empty"><div class="ei">📭</div><p>' + msg + '</p></div>';
+    el.innerHTML = '<div class="empty"><p>' + msg + '</p></div>';
     return;
   }
   el.innerHTML = filtered.map(function(b) {
@@ -2746,7 +2739,7 @@ function renderBillsOnly() {
     var safeId    = esc(b.id);
     var safeTitle = esc(b.title);
     var safeDesc  = esc(desc).replace(/'/g, '&#39;');
-    var sourceLink = b.url ? '<a href="' + esc(b.url) + '" target="_blank" class="bsource" title="View official source">🔗 Source</a>' : '';
+    var sourceLink = b.url ? '<a href="' + esc(b.url) + '" target="_blank" class="bsource" title="View official source">Source</a>' : '';
     return '<div class="bill-card">' +
       '<div class="bill-top">' +
         '<span class="bbadge ' + m.cls + '">' + m.label + '</span>' +
@@ -2755,7 +2748,7 @@ function renderBillsOnly() {
           '<div class="btitle">' + safeTitle + '</div>' +
           '<div class="bdesc">' + esc(desc) + '</div>' +
         '</div>' +
-        '<button class="bm-btn ' + (isSaved ? 'saved' : '') + '" onclick="toggleBookmark(\'' + safeId + '\')" title="' + (isSaved ? 'Remove bookmark' : 'Save bill') + '">' + (isSaved ? '🔖' : '🏷️') + '</button>' +
+        '<button class="bm-btn ' + (isSaved ? 'saved' : '') + '" onclick="toggleBookmark(\'' + safeId + '\')" title="' + (isSaved ? 'Remove bookmark' : 'Save bill') + '">' + (isSaved ? 'Saved' : 'Save') + '</button>' +
       '</div>' +
       '<div class="bill-foot">' +
         '<div class="spill ' + sc + '"><div class="sdot"></div>' + esc(b.status) + '</div>' +
@@ -2790,7 +2783,7 @@ function renderCandidates() {
   var el  = document.getElementById('candGrid');
   var src = candidates.length ? candidates : [];
   if (!src.length) {
-    el.innerHTML = '<div class="empty" style="grid-column:1/-1"><div class="ei">🗳️</div><p>No candidate data found. <a href="https://ballotpedia.org" target="_blank">Search Ballotpedia</a> for candidates in your area.</p></div>';
+    el.innerHTML = '<div class="empty" style="grid-column:1/-1"><p>No candidate data found. <a href="https://ballotpedia.org" target="_blank">Search Ballotpedia</a> for candidates in your area.</p></div>';
     return;
   }
   var note = '<div style="grid-column:1/-1;background:rgba(232,184,75,.1);border:1px solid rgba(232,184,75,.28);border-radius:11px;padding:.8rem 1rem;font-size:.78rem;color:var(--navy);margin-bottom:.2rem;">' +
@@ -2827,29 +2820,29 @@ function renderReps() {
   var list = curRepView === 'state' ? stateOfficials : fedOfficials;
 
   if (!list || !list.length) {
-    el.innerHTML = '<div class="empty"><div class="ei">🏛️</div><p>Enter a ZIP code or use GPS to see your representatives.</p></div>';
+    el.innerHTML = '<div class="empty"><p>Enter a ZIP code or use GPS to see your representatives.</p></div>';
     return;
   }
 
   // Label for the section
   var sectionNote = curRepView === 'state'
-    ? '<div style="background:rgba(232,184,75,.08);border:1px solid rgba(232,184,75,.2);border-radius:10px;padding:.65rem 1rem;font-size:.76rem;color:var(--navy);margin-bottom:.9rem;">🏛️ <strong>State Government</strong> — your Governor and state-level officials</div>'
-    : '<div style="background:rgba(192,57,43,.08);border:1px solid rgba(192,57,43,.2);border-radius:10px;padding:.65rem 1rem;font-size:.76rem;color:var(--navy);margin-bottom:.9rem;">🇺🇸 <strong>Federal Government</strong> — your U.S. Senators and House Representative</div>';
+    ? '<div style="background:rgba(232,184,75,.08);border:1px solid rgba(232,184,75,.2);border-radius:10px;padding:.65rem 1rem;font-size:.76rem;color:var(--navy);margin-bottom:.9rem;"><strong>State Government</strong> — your Governor and state-level officials</div>'
+    : '<div style="background:rgba(192,57,43,.08);border:1px solid rgba(192,57,43,.2);border-radius:10px;padding:.65rem 1rem;font-size:.76rem;color:var(--navy);margin-bottom:.9rem;"><strong>Federal Government</strong> — your U.S. Senators and House Representative</div>';
 
   el.innerHTML = sectionNote + list.map(function(o) {
     var web   = o.web || ('https://www.google.com/search?q=' + encodeURIComponent(o.name));
     var party = o.party ? ' &middot; ' + esc(o.party) : '';
-    var phone = o.phone ? '<a class="cbtn" href="tel:' + o.phone.replace(/\D/g,'') + '"><span class="ci">📞</span><span class="cl">Call</span></a>' : '';
-    var email = o.email ? '<a class="cbtn" href="mailto:' + o.email + '"><span class="ci">✉️</span><span class="cl">Email</span></a>' : '';
-    var contactBtn = o.contact ? '<a class="cbtn" href="' + o.contact + '" target="_blank"><span class="ci">📝</span><span class="cl">Contact Form</span></a>' : '';
-    var mapBtn = o.map  ? '<a class="cbtn" href="' + o.map + '" target="_blank"><span class="ci">🗺️</span><span class="cl">Office Map</span></a>' : '';
+    var phone = o.phone ? '<a class="cbtn" href="tel:' + o.phone.replace(/\D/g,'') + '"><span class="cl">Call</span></a>' : '';
+    var email = o.email ? '<a class="cbtn" href="mailto:' + o.email + '"><span class="cl">Email</span></a>' : '';
+    var contactBtn = o.contact ? '<a class="cbtn" href="' + o.contact + '" target="_blank"><span class="cl">Contact Form</span></a>' : '';
+    var mapBtn = o.map  ? '<a class="cbtn" href="' + o.map + '" target="_blank"><span class="cl">Office Map</span></a>' : '';
     var desc  = o.desc  ? '<div class="rep-desc">' + esc(o.desc) + '</div>' : '';
     var isFed = curRepView === 'federal';
     var safeN = esc(o.name).replace(/'/g, "\\'");
     var safeT = esc(o.title).replace(/'/g, "\\'");
     var chamber = (o.title || '').toLowerCase().indexOf('senate') !== -1 ? 'senate' : 'house';
     var votesBtn = isFed
-      ? '<button class="votes-btn" onclick="openVoteHistory(\'' + safeN + '\',\'' + chamber + '\',\'' + safeT + '\')">🗳️ View Voting Record</button>'
+      ? '<button class="votes-btn" onclick="openVoteHistory(\'' + safeN + '\',\'' + chamber + '\',\'' + safeT + '\')">View Voting Record</button>'
       : '';
     return '<div class="rep-card">' +
       '<div class="rh"><div class="rav">' + initials(o.name) + '</div>' +
@@ -2857,7 +2850,7 @@ function renderReps() {
       desc +
       '<div class="cgrid">' +
         contactBtn + phone + email +
-        '<a class="cbtn" href="' + web + '" target="_blank"><span class="ci">🌐</span><span class="cl">Website</span></a>' +
+        '<a class="cbtn" href="' + web + '" target="_blank"><span class="cl">Website</span></a>' +
         mapBtn +
       '</div>' +
       votesBtn +
@@ -2935,7 +2928,7 @@ function voteHistoryError() {
   document.getElementById('voteList').style.display    = 'block';
   document.getElementById('voteList').innerHTML =
     '<div style="text-align:center;padding:1.4rem;">' +
-      '<div style="font-size:1.8rem;margin-bottom:.6rem;">🔗</div>' +
+      '<div style="font-size:.9rem;font-weight:600;margin-bottom:.6rem;color:var(--navy);">Link</div>' +
       '<p style="font-size:.82rem;color:var(--muted);line-height:1.6;">' +
         'Could not load vote data.<br>Click below to view the full record online.' +
       '</p>' +
@@ -3108,7 +3101,7 @@ function buildLocalSummary(id, title, desc, source) {
     '\n\nSupporters say:\nProponents argue this bill addresses an important public need and would benefit constituents.' +
     '\n\nCritics say:\nOpponents may raise concerns about cost, implementation, or unintended consequences.' +
     '\n\nCurrent status:\n' + id + ' — ' + source.charAt(0).toUpperCase() + source.slice(1) + ' level legislation. Check congress.gov or your state legislature website for the latest status.' +
-    '\n\nℹ️ This is a basic summary generated from bill metadata. Tap "AI Summary" again for a more detailed analysis.';
+    '\n\nThis is a basic summary generated from bill metadata. Tap "AI Summary" again for a more detailed analysis.';
 }
 
 function showAIResult(text) {
@@ -3118,7 +3111,7 @@ function showAIResult(text) {
     .split('\n')
     .filter(function(l) { return l.trim(); })
     .map(function(l) {
-      return /^(Summary|Who it affects|Supporters say|Critics say|Current status|ℹ️ Tip):/.test(l)
+      return /^(Summary|Who it affects|Supporters say|Critics say|Current status|Tip):/.test(l)
         ? '<p><strong>' + l + '</strong></p>'
         : '<p>' + l + '</p>';
     }).join('');
@@ -3195,7 +3188,7 @@ function fetchLiveFeedFallback() {
     renderLiveFeed();
   }).catch(function() {
     document.getElementById('liveTicker').innerHTML =
-      '<div class="live-empty"><div class="live-empty-icon">📡</div>' +
+      '<div class="live-empty">' +
       '<div class="live-empty-text">Unable to connect to Congress.gov right now.<br>Try refreshing in a moment.</div></div>';
   });
 }
@@ -3214,14 +3207,14 @@ function detectActionType(text) {
 
 function getActionTypeLabel(type) {
   var map = {
-    vote: { icon: '🗳️', label: 'Vote' },
-    intro: { icon: '📝', label: 'Introduced' },
-    committee: { icon: '🔬', label: 'Committee Action' },
-    amendment: { icon: '✏️', label: 'Amendment' },
-    signed: { icon: '✍️', label: 'Signed / Enacted' },
-    floor: { icon: '🗣️', label: 'Floor Action' },
-    cloture: { icon: '⚡', label: 'Cloture / Filibuster' },
-    update: { icon: '📋', label: 'Update' }
+    vote: { icon: '', label: 'Vote' },
+    intro: { icon: '', label: 'Introduced' },
+    committee: { icon: '', label: 'Committee Action' },
+    amendment: { icon: '', label: 'Amendment' },
+    signed: { icon: '', label: 'Signed / Enacted' },
+    floor: { icon: '', label: 'Floor Action' },
+    cloture: { icon: '', label: 'Cloture / Filibuster' },
+    update: { icon: '', label: 'Update' }
   };
   return map[type] || map.update;
 }
@@ -3248,8 +3241,8 @@ function getTimeGroup(dateStr) {
   var now = new Date();
   var diff = now - d;
   var hrs = diff / 3600000;
-  if (hrs < 1) return '🔴 In the Last Hour';
-  if (hrs < 3) return '🟡 Last 2–3 Hours';
+  if (hrs < 1) return 'In the Last Hour';
+  if (hrs < 3) return 'Last 2-3 Hours';
   if (hrs < 6) return 'Earlier Today';
   if (hrs < 24) return 'Today';
   if (hrs < 48) return 'Yesterday';
@@ -3265,7 +3258,7 @@ function renderLiveFeed() {
 
   if (filtered.length === 0) {
     ticker.innerHTML =
-      '<div class="live-empty"><div class="live-empty-icon">🏛️</div>' +
+      '<div class="live-empty">' +
       '<div class="live-empty-text">No ' + (liveFeedFilter === 'all' ? '' : liveFeedFilter + ' ') + 'floor activity right now.<br>Congress may not be in session.</div></div>';
     return;
   }
@@ -3295,7 +3288,7 @@ function renderLiveFeed() {
     html += '<div class="live-item ' + chamber + '">' +
       '<div class="live-time">' + formatLiveTime(dateStr) + '</div>' +
       '<div class="live-body">' +
-        '<div class="live-chamber-tag">' + (chamber === 'house' ? '🏛 House' : '🏛 Senate') + '</div>' +
+        '<div class="live-chamber-tag">' + (chamber === 'house' ? 'House' : 'Senate') + '</div>' +
         (billId ? '<div style="font-size:.65rem;color:var(--muted);margin-bottom:2px;font-weight:600;">' + esc(billId) + '</div>' : '') +
         '<div class="live-text">' + desc + '</div>' +
         '<div class="live-type"><span class="live-type-icon">' + typeInfo.icon + '</span>' + typeInfo.label + '</div>' +
@@ -3307,7 +3300,7 @@ function renderLiveFeed() {
   var houseCount = filtered.filter(function(a) { return a._chamber === 'house'; }).length;
   var senateCount = filtered.filter(function(a) { return a._chamber === 'senate'; }).length;
   html += '<div class="live-summary">' +
-    '📊 Showing <strong>' + filtered.length + '</strong> actions' +
+    'Showing <strong>' + filtered.length + '</strong> actions' +
     (liveFeedFilter === 'all' ? ' — <span style="color:#3B82F6;">' + houseCount + ' House</span> · <span style="color:#E53E3E;">' + senateCount + ' Senate</span>' : '') +
     '</div>';
 
@@ -3387,7 +3380,7 @@ function renderCommunity() {
           '<span class="comm-cat-pill">' + catLabel + '</span>' +
           '<span>' + esc(t.authorName || 'Anonymous') + '</span>' +
           '<span>' + ago + '</span>' +
-          '<span class="comm-count">💬 ' + (t.messageCount || 0) + '</span>' +
+          '<span class="comm-count">' + (t.messageCount || 0) + ' replies</span>' +
         '</div>' +
         (preview ? '<div class="comm-topic-preview">' + preview + '</div>' : '') +
       '</div>';
@@ -3468,7 +3461,7 @@ function openTopic(topicId) {
 
 function showCreateTopic() {
   if (!currentUser || isGuest) {
-    showToast('🔒 Sign in to start a discussion');
+    showToast('Sign in to start a discussion');
     return;
   }
   var overlay = document.createElement('div');
@@ -3533,7 +3526,7 @@ function submitTopic() {
 
 function postMessage(topicId) {
   if (!db || !currentUser || isGuest) {
-    showToast('🔒 Sign in to reply');
+    showToast('Sign in to reply');
     return;
   }
   var text = document.getElementById('commReplyText').value.trim();
@@ -3643,8 +3636,8 @@ function renderTrending() {
   var top = scored.slice(0, 5);
 
   var catLabels = { edu:'Education', health:'Health', tax:'Tax', env:'Environment', hse:'Housing', other:'Other' };
-  var ranks = ['🥇 #1 Trending','🥈 #2 Trending','🥉 #3 Trending','🔥 Hot','📈 Rising'];
-  var hotLabels = ['🔥 Hot','🔥 Hot','⚡ Active','📈 Rising','📊 Moving'];
+  var ranks = ['#1 Trending','#2 Trending','#3 Trending','Trending','Rising'];
+  var hotLabels = ['Hot','Hot','Active','Rising','Moving'];
 
   document.getElementById('trendingState').textContent = stateFull || stateAbbr || 'Your State';
   document.getElementById('trendingCards').innerHTML = top.map(function(item, i) {
@@ -3699,73 +3692,73 @@ function runImpactAnalysis() {
   // Education impacts
   if (/school|education|student|teacher|college|university|literacy|curriculum|pell|loan/.test(text)) {
     if (kids === 'yes') {
-      impacts.push({ level:'high', emoji:'🏫', label:'Direct impact on your children', body:'This bill directly affects K–12 schools. As a parent, changes to school funding, curriculum, or policy will directly affect your children\'s education.', tags:['K-12 Schools','Your Children','Education Policy'] });
+      impacts.push({ level:'high', emoji:'', label:'Direct impact on your children', body:'This bill directly affects K–12 schools. As a parent, changes to school funding, curriculum, or policy will directly affect your children\'s education.', tags:['K-12 Schools','Your Children','Education Policy'] });
     }
     if (age === 'student') {
-      impacts.push({ level:'high', emoji:'🎓', label:'Directly affects you as a student', body:'As a student, this bill could impact your tuition costs, financial aid, school resources, or educational opportunities.', tags:['Students','Financial Aid','School Funding'] });
+      impacts.push({ level:'high', emoji:'', label:'Directly affects you as a student', body:'As a student, this bill could impact your tuition costs, financial aid, school resources, or educational opportunities.', tags:['Students','Financial Aid','School Funding'] });
     }
     if (job === 'public') {
-      impacts.push({ level:'medium', emoji:'👩‍🏫', label:'May affect your workplace', body:'Changes to education funding can affect public sector workers in schools, administration, and related agencies.', tags:['Public Employees','School Staff'] });
+      impacts.push({ level:'medium', emoji:'', label:'May affect your workplace', body:'Changes to education funding can affect public sector workers in schools, administration, and related agencies.', tags:['Public Employees','School Staff'] });
     }
   }
 
   // Tax impacts
   if (/tax|revenue|deduction|credit|bracket|irs|refund|withhold/.test(text)) {
     if (income === 'low' || income === 'lower-mid') {
-      impacts.push({ level:'high', emoji:'💰', label:'Could change your tax bill', body:'This tax legislation may directly affect lower and middle income households. Check if it includes credits or deductions relevant to your income bracket.', tags:['Income Tax','Tax Credits','Your Bracket'] });
+      impacts.push({ level:'high', emoji:'', label:'Could change your tax bill', body:'This tax legislation may directly affect lower and middle income households. Check if it includes credits or deductions relevant to your income bracket.', tags:['Income Tax','Tax Credits','Your Bracket'] });
     } else if (income === 'mid') {
-      impacts.push({ level:'medium', emoji:'💵', label:'May affect your taxes', body:'Middle-income households could see changes to their tax liability depending on the specific provisions of this bill.', tags:['Middle Class','Tax Changes'] });
+      impacts.push({ level:'medium', emoji:'', label:'May affect your taxes', body:'Middle-income households could see changes to their tax liability depending on the specific provisions of this bill.', tags:['Middle Class','Tax Changes'] });
     } else {
-      impacts.push({ level:'low', emoji:'📊', label:'Likely affects higher earners more', body:'This tax legislation may have greater impact on higher income brackets. Review the specific provisions to understand how your taxes could change.', tags:['Tax Policy','Higher Income'] });
+      impacts.push({ level:'low', emoji:'', label:'Likely affects higher earners more', body:'This tax legislation may have greater impact on higher income brackets. Review the specific provisions to understand how your taxes could change.', tags:['Tax Policy','Higher Income'] });
     }
     if (home === 'yes') {
-      impacts.push({ level:'medium', emoji:'🏠', label:'Could affect your property taxes or mortgage deduction', body:'Homeowners often have unique tax situations. Look for provisions related to mortgage interest deductions or property tax credits.', tags:['Homeowners','Property Tax','Mortgage Deduction'] });
+      impacts.push({ level:'medium', emoji:'', label:'Could affect your property taxes or mortgage deduction', body:'Homeowners often have unique tax situations. Look for provisions related to mortgage interest deductions or property tax credits.', tags:['Homeowners','Property Tax','Mortgage Deduction'] });
     }
   }
 
   // Property/housing impacts
   if (/housing|rent|mortgage|zoning|afford|home|property|evict|tenant|landlord/.test(text)) {
     if (home === 'no') {
-      impacts.push({ level:'high', emoji:'🏠', label:'Directly affects renters', body:'As a renter, housing legislation can affect your rent prices, tenant rights, eviction protections, and the availability of affordable units in your area.', tags:['Renters','Affordable Housing','Tenant Rights'] });
+      impacts.push({ level:'high', emoji:'', label:'Directly affects renters', body:'As a renter, housing legislation can affect your rent prices, tenant rights, eviction protections, and the availability of affordable units in your area.', tags:['Renters','Affordable Housing','Tenant Rights'] });
     } else {
-      impacts.push({ level:'medium', emoji:'🏡', label:'Affects your property value & rights', body:'As a homeowner, this bill may affect your property value, zoning rules, or neighborhood development patterns.', tags:['Homeowners','Property Value','Zoning'] });
+      impacts.push({ level:'medium', emoji:'', label:'Affects your property value & rights', body:'As a homeowner, this bill may affect your property value, zoning rules, or neighborhood development patterns.', tags:['Homeowners','Property Value','Zoning'] });
     }
   }
 
   // Health impacts
   if (/health|medicaid|medicare|insurance|drug|prescri|clinic|hospital|mental|opioid/.test(text)) {
     if (income === 'low' || income === 'lower-mid') {
-      impacts.push({ level:'high', emoji:'🏥', label:'Could affect your healthcare access', body:'Lower-income households often rely on Medicaid and community health programs. Changes to healthcare legislation can directly affect your coverage options and costs.', tags:['Healthcare Access','Medicaid','Insurance Coverage'] });
+      impacts.push({ level:'high', emoji:'', label:'Could affect your healthcare access', body:'Lower-income households often rely on Medicaid and community health programs. Changes to healthcare legislation can directly affect your coverage options and costs.', tags:['Healthcare Access','Medicaid','Insurance Coverage'] });
     }
     if (age === 'senior') {
-      impacts.push({ level:'high', emoji:'💊', label:'Directly affects Medicare & senior health', body:'As a senior, changes to Medicare, prescription drug pricing, and healthcare access are highly relevant to your daily life and long-term care options.', tags:['Medicare','Seniors','Prescription Drugs'] });
+      impacts.push({ level:'high', emoji:'', label:'Directly affects Medicare & senior health', body:'As a senior, changes to Medicare, prescription drug pricing, and healthcare access are highly relevant to your daily life and long-term care options.', tags:['Medicare','Seniors','Prescription Drugs'] });
     } else {
-      impacts.push({ level:'medium', emoji:'🩺', label:'May affect your health coverage', body:'This healthcare legislation could change insurance premiums, coverage requirements, or access to medical services for people in your situation.', tags:['Health Insurance','Coverage','Costs'] });
+      impacts.push({ level:'medium', emoji:'', label:'May affect your health coverage', body:'This healthcare legislation could change insurance premiums, coverage requirements, or access to medical services for people in your situation.', tags:['Health Insurance','Coverage','Costs'] });
     }
   }
 
   // Environment impacts
   if (/environment|climate|air|water|energy|emission|carbon|pollution|clean/.test(text)) {
-    impacts.push({ level:'medium', emoji:'🌿', label:'Affects your community environment', body:'Environmental legislation impacts air quality, water safety, and long-term climate conditions in your area. Effects are felt by everyone but may be stronger in certain regions.', tags:['Clean Air','Clean Water','Climate','Community Health'] });
+    impacts.push({ level:'medium', emoji:'', label:'Affects your community environment', body:'Environmental legislation impacts air quality, water safety, and long-term climate conditions in your area. Effects are felt by everyone but may be stronger in certain regions.', tags:['Clean Air','Clean Water','Climate','Community Health'] });
     if (job === 'employed' || job === 'selfemployed') {
-      impacts.push({ level:'low', emoji:'⚡', label:'May affect energy costs for businesses', body:'Environmental regulations can change energy costs for businesses. This could affect your workplace or industry depending on the sector.', tags:['Business Costs','Energy Policy','Industry'] });
+      impacts.push({ level:'low', emoji:'', label:'May affect energy costs for businesses', body:'Environmental regulations can change energy costs for businesses. This could affect your workplace or industry depending on the sector.', tags:['Business Costs','Energy Policy','Industry'] });
     }
   }
 
   // Employment/economy
   if (/wage|employ|worker|labor|union|job|unemployment|business|small business/.test(text)) {
     if (job === 'unemployed') {
-      impacts.push({ level:'high', emoji:'💼', label:'Directly relevant to your job search', body:'Labor and employment legislation can affect job availability, unemployment benefits, worker protections, and hiring practices — all highly relevant if you are currently job seeking.', tags:['Employment','Job Market','Worker Rights'] });
+      impacts.push({ level:'high', emoji:'', label:'Directly relevant to your job search', body:'Labor and employment legislation can affect job availability, unemployment benefits, worker protections, and hiring practices — all highly relevant if you are currently job seeking.', tags:['Employment','Job Market','Worker Rights'] });
     } else if (job === 'selfemployed') {
-      impacts.push({ level:'medium', emoji:'🏪', label:'May affect your business', body:'Small business and self-employment legislation can impact regulations, taxes, and operating costs for entrepreneurs and independent workers.', tags:['Small Business','Self-Employment','Regulations'] });
+      impacts.push({ level:'medium', emoji:'', label:'May affect your business', body:'Small business and self-employment legislation can impact regulations, taxes, and operating costs for entrepreneurs and independent workers.', tags:['Small Business','Self-Employment','Regulations'] });
     } else {
-      impacts.push({ level:'medium', emoji:'👷', label:'Could affect your workplace', body:'Labor legislation may change workplace regulations, minimum wage, benefits requirements, or union rules that affect employees across sectors.', tags:['Workers','Labor Law','Wages'] });
+      impacts.push({ level:'medium', emoji:'', label:'Could affect your workplace', body:'Labor legislation may change workplace regulations, minimum wage, benefits requirements, or union rules that affect employees across sectors.', tags:['Workers','Labor Law','Wages'] });
     }
   }
 
   // Default if no specific match
   if (!impacts.length) {
-    impacts.push({ level:'low', emoji:'📋', label:'General civic impact', body:'This bill has broad civic implications but may not directly target your specific demographic profile. It\'s still worth understanding how it shapes policy in your community.', tags:['Civic Policy','Community','General Impact'] });
+    impacts.push({ level:'low', emoji:'', label:'General civic impact', body:'This bill has broad civic implications but may not directly target your specific demographic profile. It\'s still worth understanding how it shapes policy in your community.', tags:['Civic Policy','Community','General Impact'] });
   }
 
   // Render results
@@ -3796,7 +3789,7 @@ function runImpactAnalysis() {
 function toggleDark() {
   isDark = !isDark;
   document.body.classList.toggle('dark', isDark);
-  document.getElementById('darkBtn').textContent = isDark ? '☀️ Light' : '🌙 Dark';
+  document.getElementById('darkBtn').textContent = isDark ? 'Light' : 'Dark';
 }
 
 // ═══════════════════════════════════════════════════
@@ -3820,14 +3813,14 @@ function toggleBookmark(billId) {
   if (bookmarks[billId]) {
     delete bookmarks[billId];
     if (currentUser) { removeBookmarkFromFirestore(currentUser.uid, billId); }
-    showToast('🏷️ Bill removed from saved');
+    showToast('Bill removed from saved');
   } else {
     bookmarks[billId] = bill;
     if (currentUser) {
       saveBookmarkToFirestore(currentUser.uid, bill);
-      showToast('🔖 Saved! We\'ll email you at ' + currentUser.email + ' if this bill\'s status changes.');
+      showToast('Saved! We\'ll email you at ' + currentUser.email + ' if this bill\'s status changes.');
     } else if (isGuest) {
-      showToast('🔖 Saved locally. Sign in to get email notifications when status changes!');
+      showToast('Saved locally. Sign in to get email notifications when status changes!');
     }
   }
   renderBillsOnly();
@@ -3839,7 +3832,7 @@ function renderBookmarks() {
   if (!el) { return; }
   var saved = Object.values(bookmarks);
   if (!saved.length) {
-    el.innerHTML = '<div class="empty-bm"><div class="ei">🔖</div><p>No saved bills yet.<br>Tap the 🏷️ bookmark icon on any bill to save it here.</p></div>';
+    el.innerHTML = '<div class="empty-bm"><p>No saved bills yet.<br>Tap the bookmark icon on any bill to save it here.</p></div>';
     return;
   }
   el.innerHTML = saved.map(function(b) {
@@ -3855,11 +3848,11 @@ function renderBookmarks() {
       '<div class="bill-top">' +
         '<span class="bbadge ' + m.cls + '">' + m.label + '</span>' +
         '<div class="binfo">' +
-          '<div class="bid">' + safeId + ' ' + src + ' ' + (b.url ? '<a href="' + esc(b.url) + '" target="_blank" class="bsource" title="View official source">🔗 Source</a>' : '') + '</div>' +
+          '<div class="bid">' + safeId + ' ' + src + ' ' + (b.url ? '<a href="' + esc(b.url) + '" target="_blank" class="bsource" title="View official source">Source</a>' : '') + '</div>' +
           '<div class="btitle">' + safeTitle + '</div>' +
           '<div class="bdesc">' + esc(desc) + '</div>' +
         '</div>' +
-        '<button class="bm-btn saved" onclick="toggleBookmark(\'' + safeId + '\')" title="Remove bookmark">🔖</button>' +
+        '<button class="bm-btn saved" onclick="toggleBookmark(\'' + safeId + '\')" title="Remove bookmark">Saved</button>' +
       '</div>' +
       '<div class="bill-foot">' +
         '<div class="spill ' + sc + '"><div class="sdot"></div>' + esc(b.status) + '</div>' +
@@ -3955,7 +3948,7 @@ function copyLetter() {
     navigator.clipboard.writeText(text).then(function() {
       var btn = document.querySelector('.copy-btn');
       var orig = btn.textContent;
-      btn.textContent = '✅ Copied!';
+      btn.textContent = 'Copied!';
       setTimeout(function() { btn.textContent = orig; }, 2000);
     });
   } else {
@@ -3993,5 +3986,7 @@ window.addEventListener('load', function() {
 </script>
 <!-- Toast notification -->
 <div class="toast" id="toast"></div>
+<script data-goatcounter="https://srivaishnavi.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
